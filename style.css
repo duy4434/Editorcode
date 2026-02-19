@@ -1,0 +1,40 @@
+
+/* ให้ทุก Eliment */
+*{  
+    margin: 0%;
+    padding: 0%;
+     /* อ้างอิงจากขนาดจริง */
+    box-sizing: border-box; 
+}
+body {
+    background-color: rgb(29, 2, 2);  /*กำหนดสีพื้นหลัง*/
+    color: aliceblue;           /*กำหนดสีตัวหนังสือ*/
+}
+.container{
+    width: 100;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+}
+.input,.output{
+    flex-basis: 50%;  /*กำหนดแบ่งครึ่ง ระหว่าง input กับ output*/
+    padding: 10px;  /*กำหนดระยหห่าง*/
+}
+label{ 
+   font-weight: bold;
+
+}
+textarea{
+    width: 100%;
+    height: 30%;
+    padding: 10px 20px;
+    outline: none;
+    font-size: 18px;
+}
+iframe {
+    width: 100%;
+    height: 97%;
+    background-color: aliceblue;
+    outline: none;
+
+}
